@@ -1,6 +1,6 @@
 # Komentář k vyhlášce č. 206/2012 Sb., o odborné způsobilosti pro nakládání s přípravky
 
-Otevřený komentář k vyhlášce č. 206/2012 Sb. — § po §: doslovné znění, výklad, zmocnění a jeho meze, kazuistika, protiargumenty a praktický závěr; odborná způsobilost, osvědčení, základní kurz, doplňující školení, zkouška, přípravky na ochranu rostlin, zákon č. 326/2004 Sb., směrnice 2009/128/ES, přílohy 1–4
+Otevřený komentář k vyhlášce č. 206/2012 Sb. — § po §: doslovné znění, výklad, zmocnění a jeho meze, kazuistika, protiargumenty a praktický závěr; odborné způsobilosti, osvědčení, základní kurz, doplňující školení, zkouška, přípravky na ochranu rostlin, zákon č. 326/2004 Sb., směrnice 2009/128/ES, přílohy 1–4
 
 Konsolidované znění: dokument e-Sbírky `SB-2012-00206_2023-07-01`.
 
